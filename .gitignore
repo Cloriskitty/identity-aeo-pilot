@@ -1,0 +1,5 @@
+__pycache__/
+*.csv
+!template.csv
+baseline.md
+followup.md
