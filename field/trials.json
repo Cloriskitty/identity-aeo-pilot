@@ -1,0 +1,67 @@
+{
+  "utc": "2027-01-01T00:32:24.165373+00:00",
+  "cli": "temporal version 1.11.0 (Server 1.33.0, UI 2.61.0)",
+  "sdk": "1.38.0",
+  "trials": [
+    {
+      "trial": 1,
+      "workflow_id": "0f9d6bb05fa7421b9bc0227b3a50f505",
+      "run_id": "01a2cea9-8434-700b-8645-9cf2fe0a3354",
+      "seconds": 0.131,
+      "result": "approved:0f9d6bb05fa7421b9bc0227b3a50f505",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    },
+    {
+      "trial": 2,
+      "workflow_id": "ae0078f3d0684b68b476f6a650edf667",
+      "run_id": "01a2cea9-845d-75c8-b0dd-3e7dfcfcb622",
+      "seconds": 0.027,
+      "result": "approved:ae0078f3d0684b68b476f6a650edf667",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    },
+    {
+      "trial": 3,
+      "workflow_id": "254f92f734a240d3853de3234909ff20",
+      "run_id": "01a2cea9-8477-7ce0-8ffc-25e64c6b608a",
+      "seconds": 0.028,
+      "result": "approved:254f92f734a240d3853de3234909ff20",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    }
+  ],
+  "ui": {
+    "status": 200,
+    "bytes": 2468,
+    "namespace": "default"
+  },
+  "grpc": true
+}

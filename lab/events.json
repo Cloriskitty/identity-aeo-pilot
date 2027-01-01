@@ -1,0 +1,9 @@
+[
+  ["s1","visit","https://chatgpt.com/"],
+  ["s2","visit","https://www.perplexity.ai/"],
+  ["s3","visit","https://chatgpt.com/"],
+  ["s4","visit",""],
+  ["s1","evaluate"], ["s1","intent"], ["s1","intent"], ["s1","complete"],
+  ["s2","evaluate"], ["s2","intent"],
+  ["s4","evaluate"], ["s4","intent"], ["s4","complete"]
+]

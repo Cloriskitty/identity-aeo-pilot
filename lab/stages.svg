@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 238">
+<rect width="780" height="238" rx="14" fill="#102437"/>
+<g font-family="Arial,sans-serif" fill="white" font-size="17">
+<text x="28" y="36" font-weight="bold">Correct decisions by stage</text>
+<text x="490" y="36" fill="#b0c4de">Before</text>
+<text x="600" y="36" fill="#55e4bb">After edit</text>
+<text x="28" y="83">Discover</text>
+<rect x="155" y="63" width="170" height="11" rx="4" fill="#b0c4de"/>
+<text x="335" y="73" fill="#b0c4de">1/3</text>
+<rect x="155" y="83" width="170" height="11" rx="4" fill="#55e4bb"/>
+<text x="335" y="93" fill="#55e4bb">1/3</text>
+<text x="28" y="139">Evaluate</text>
+<rect x="155" y="119" width="204" height="11" rx="4" fill="#b0c4de"/>
+<text x="369" y="129" fill="#b0c4de">2/5</text>
+<rect x="155" y="139" width="510" height="11" rx="4" fill="#55e4bb"/>
+<text x="675" y="149" fill="#55e4bb">5/5</text>
+<text x="28" y="195">Intent</text>
+<rect x="155" y="175" width="255" height="11" rx="4" fill="#b0c4de"/>
+<text x="420" y="185" fill="#b0c4de">1/2</text>
+<rect x="155" y="195" width="255" height="11" rx="4" fill="#55e4bb"/>
+<text x="420" y="205" fill="#55e4bb">1/2</text>
+</g></svg>

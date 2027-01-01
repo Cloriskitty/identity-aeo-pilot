@@ -1,16 +1,54 @@
-# Which identity checks do AI assistants recommend?
+# AI Visibility & Agent Experience Lab
+
+**Can a developer find the right guide and finish a real workflow?** An independent Temporal case study spanning search, documentation navigation and local execution.
+
+**[Independent agent pilot](field/agents/README.md)** · Three fresh agents each completed all three tasks. They used 9, 8 and 7 reads respectively. The same generated Worker passed nine local workflow executions. One session per condition limits conclusions about speed or success.
+
+[Read the experiment](field/README.md) · [Inspect run histories](field/control.json) · [Download and open the interactive demo](field/demo.html)
+
+The Markdown index took **77.9% fewer bytes** across three selected paths. Yet a URL-based navigator looking for a Python Worker ended up on a Cloud Run page. Promoting one existing link locally recovered that query. In a separate live test, **3/3 local workflows** completed after a replacement Worker picked up a pending approval.
+
+| Study | What ran | Evidence |
+|---|---|---|
+| 01 · Discovery | Six public web searches | [First destinations](field/discovery.md) |
+| 02 · Developer onboarding | Official pages, 18 deterministic navigation traces and a real Temporal server | [Findings and engineering brief](field/README.md) |
+| 03 · Referral to activation | Interactive mock signup and synthetic session replay | [Local demo](field/demo.html) · [Attribution rules](lab/brief.md) |
+
+No paid API calls, real signups or production conversion data. The demo runs locally in a browser and sends no data.
+
+## Earlier studies
+
+[Heading retrieval test](lab/report.md) · [Claim evidence](lab/evidence.json) · [Socure research design](plan.md)
+
+The ten-question heading test is exploratory. Ties follow card order and the citation check uses pre-reviewed cards. In all 120 card permutations, 60 scored 4→7 and 60 scored 2→6. These permutations measure sensitivity to ordering.
+
+
+
+Python 3.10+ standard library. Run from the repository root. The first command refreshes only the generated Markdown report. No credentials or network required.
+
+```sh
+python3 experiment.py
+cat lab/report.md
+python3 -m unittest -v
+```
+
+Change the candidate headings in [panel.json](lab/panel.json) and rerun to challenge the result. The public search observations are a separate manual snapshot. No vendor affiliation, production deployment, live AI answer measurement or growth claim.
+
+---
+
+## Which identity checks do AI assistants recommend?
 
 An independent answer engine optimization (AEO) pilot for identity verification. Socure is the example company. This is a proposed study with an executable measurement framework. **No live answers have been collected.** No affiliation or endorsement is implied.
 
 [Open the 48-run template](template.csv) · [Review the experiment plan](plan.md) · [Inspect the scoring code](pilot.py)
 
-## The buyer question
+### The buyer question
 
 A fintech has already verified a customer’s ID. The customer now needs to recover an account. Does an AI assistant explain when a selfie check can help, what prior evidence it needs, and when to escalate?
 
 The [public product catalog](https://www.socure.com/products) is a starting point for verifying product claims. Check current documentation before scoring. Keep product capabilities separate from a buyer’s own risk policy.
 
-## Run a wave
+### Run a wave
 
 Python 3.10+ with no third-party packages. The script generates a manual review sheet and aggregates completed labels. It makes no API requests.
 
@@ -24,7 +62,7 @@ python3 -m unittest -v
 
 Each wave covers four prompts across ChatGPT, Claude, Gemini and Perplexity, repeated on three days. Run each prompt in a fresh conversation with web search on and the same locale. Record exact model/version when available, date and reviewer. Use only public examples, never real account records. Keep working files private. Tests use synthetic labels only.
 
-## Scoring guide
+### Scoring guide
 
 | Field | Enter 1 when |
 |---|---|
@@ -36,7 +74,7 @@ Otherwise score 0. Use `ok` only for reviewed answers, `failed` for unsuccessful
 
 The report separates the branded control from unbranded discovery. Failed and pending rows are visible and excluded from rate denominators. A missing denominator displays a dash. An evidence field check cannot replace a human reading the cited page.
 
-## Turn a finding into an edit
+### Turn a finding into an edit
 
 | Observation | Next action | Follow-up measure |
 |---|---|---|

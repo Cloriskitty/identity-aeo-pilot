@@ -1,0 +1,97 @@
+{
+  "utc": "2027-01-01T01:31:01.855257+00:00",
+  "cli": "temporal version 1.11.0 (Server 1.33.0, UI 2.61.0)",
+  "sdk": "1.38.0",
+  "trials": [
+    {
+      "trial": 1,
+      "workflow_id": "a6c4e20215794f6f985e9eb4f20121be",
+      "run_id": "01a2cedf-31dc-742a-b617-edb07b37ce91",
+      "paused_history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes"
+      ],
+      "paused_status": "RUNNING",
+      "resume_ms": 21.8,
+      "seconds": 1.132,
+      "result": "approved:a6c4e20215794f6f985e9eb4f20121be",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    },
+    {
+      "trial": 2,
+      "workflow_id": "b004f7574fec468a80e7da635880dcc4",
+      "run_id": "01a2cedf-35f8-7518-b74f-a105975ed4b2",
+      "paused_history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes"
+      ],
+      "paused_status": "RUNNING",
+      "resume_ms": 35.6,
+      "seconds": 1.072,
+      "result": "approved:b004f7574fec468a80e7da635880dcc4",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    },
+    {
+      "trial": 3,
+      "workflow_id": "381bed54931241ac8d39ae845a3f0eba",
+      "run_id": "01a2cedf-3a2a-7952-b2e5-c15dd7d5c06b",
+      "paused_history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes"
+      ],
+      "paused_status": "RUNNING",
+      "resume_ms": 92.1,
+      "seconds": 1.173,
+      "result": "approved:381bed54931241ac8d39ae845a3f0eba",
+      "history": [
+        "workflow_execution_started_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_signaled_event_attributes",
+        "workflow_task_scheduled_event_attributes",
+        "workflow_task_started_event_attributes",
+        "workflow_task_completed_event_attributes",
+        "workflow_execution_completed_event_attributes"
+      ]
+    }
+  ],
+  "ui": {
+    "status": 200,
+    "bytes": 2468,
+    "namespace": "default"
+  },
+  "grpc": true
+}

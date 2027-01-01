@@ -1,0 +1,7 @@
+{
+  "resume": ["home", "resume exactly where they left off after crashes"],
+  "hosting": ["home", "Self-Host the Temporal Service or use Temporal Cloud"],
+  "local": ["cli", "temporal server start-dev", "the development server is not intended for production use"],
+  "ui": ["cli", "Web UI for the default configuration at: http://localhost:8233"],
+  "signup": ["cloud", "directly", "AWS Marketplace", "Google Cloud Marketplace", "return to Temporal to finish signing up"]
+}

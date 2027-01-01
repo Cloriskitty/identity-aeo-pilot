@@ -1,0 +1,189 @@
+[
+  {
+    "query": "CLI server command reference",
+    "arm": "HTML",
+    "path": [
+      "/",
+      "/cli",
+      "/cli/command-reference",
+      "/cli/command-reference/server"
+    ],
+    "target": "/cli/command-reference/server",
+    "found": true
+  },
+  {
+    "query": "CLI server command reference",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/cli/llms.txt",
+      "/cli/command-reference/server.md"
+    ],
+    "target": "/cli/command-reference/server.md",
+    "found": true
+  },
+  {
+    "query": "Start local server and open web UI",
+    "arm": "HTML",
+    "path": [
+      "/"
+    ],
+    "target": "/cli/command-reference/server",
+    "found": false
+  },
+  {
+    "query": "Start local server and open web UI",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/web-ui.md"
+    ],
+    "target": "/cli/command-reference/server.md",
+    "found": false
+  },
+  {
+    "query": "Python workers run worker process",
+    "arm": "HTML",
+    "path": [
+      "/",
+      "/develop/python",
+      "/develop/python/workers/run-worker-process"
+    ],
+    "target": "/develop/python/workers/run-worker-process",
+    "found": true
+  },
+  {
+    "query": "Python workers run worker process",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/serverless-workers/cloud-run.md"
+    ],
+    "target": "/develop/python/workers/run-worker-process.md",
+    "found": false
+  },
+  {
+    "query": "How can Python poll a task queue?",
+    "arm": "HTML",
+    "path": [
+      "/",
+      "/develop/python",
+      "/develop/task-queue-priority-fairness"
+    ],
+    "target": "/develop/python/workers/run-worker-process",
+    "found": false
+  },
+  {
+    "query": "How can Python poll a task queue?",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/task-queue.md"
+    ],
+    "target": "/develop/python/workers/run-worker-process.md",
+    "found": false
+  },
+  {
+    "query": "Cloud get started",
+    "arm": "HTML",
+    "path": [
+      "/",
+      "/cloud",
+      "/cloud/get-started"
+    ],
+    "target": "/cloud/get-started",
+    "found": true
+  },
+  {
+    "query": "Cloud get started",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/cloud/llms.txt",
+      "/cloud/get-started.md"
+    ],
+    "target": "/cloud/get-started.md",
+    "found": true
+  },
+  {
+    "query": "Register a hosted account",
+    "arm": "HTML",
+    "path": [
+      "/"
+    ],
+    "target": "/cloud/get-started",
+    "found": false
+  },
+  {
+    "query": "Register a hosted account",
+    "arm": "Index",
+    "path": [
+      "/llms.txt",
+      "/self-hosted-guide/llms.txt"
+    ],
+    "target": "/cloud/get-started.md",
+    "found": false
+  },
+  {
+    "query": "CLI server command reference",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/cli/llms.txt",
+      "/cli/command-reference/server.md"
+    ],
+    "target": "/cli/command-reference/server.md",
+    "found": true
+  },
+  {
+    "query": "Start local server and open web UI",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/web-ui.md"
+    ],
+    "target": "/cli/command-reference/server.md",
+    "found": false
+  },
+  {
+    "query": "Python workers run worker process",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/develop/python/workers/run-worker-process.md"
+    ],
+    "target": "/develop/python/workers/run-worker-process.md",
+    "found": true
+  },
+  {
+    "query": "How can Python poll a task queue?",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/task-queue.md"
+    ],
+    "target": "/develop/python/workers/run-worker-process.md",
+    "found": false
+  },
+  {
+    "query": "Cloud get started",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/cloud/llms.txt",
+      "/cloud/get-started.md"
+    ],
+    "target": "/cloud/get-started.md",
+    "found": true
+  },
+  {
+    "query": "Register a hosted account",
+    "arm": "Local patch",
+    "path": [
+      "/llms.txt",
+      "/self-hosted-guide/llms.txt"
+    ],
+    "target": "/cloud/get-started.md",
+    "found": false
+  }
+]

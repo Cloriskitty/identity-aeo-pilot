@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent experience | Temporal field notes</title>
+<style>
+body{background:#102437;color:#e6f0f3;font:17px/1.55 system-ui;margin:6vw auto;width:min(90%,820px)}
+h1{font: bold clamp(36px,6vw,62px)/1.08 Georgia;letter-spacing:-1px}h2{margin-top:40px}
+small,b,strong{color:#67e8c1}section{border-top:1px solid #466074;margin:24px 0}
+button,select{padding:12px;border-radius:5px;border:none;font:inherit;margin:5px 3px;cursor:pointer}button{background:#67e8c1;color:#102437}button:disabled{opacity:.45}
+i{display:inline-block;height:9px;background:#91b5d0}i+i{background:#67e8c1}
+pre{overflow:auto;padding:16px;background:#071929}a{color:#67e8c1}
+</style>
+<small>FIELD NOTES &nbsp; / &nbsp; TEMPORAL &nbsp; / &nbsp; 01 JAN 2027</small>
+<h1>Less to read.<br>Still easy to get lost.</h1>
+<p>Across three selected documentation paths, the index required fewer bytes. A simple URL navigator still missed the Python Worker guide.</p>
+<section><h2>01 &nbsp; Find the target page</h2>
+<p>HTML vs. <b>Markdown index</b> · target hits across six prompts</p>
+<div>HTML &nbsp; 3/6</div><i style="width:50%"></i>
+<div>Index &nbsp; 2/6</div><i hidden style="width:0"></i><i style="width:33.33%"></i>
+<p>“Python workers run worker process” led the index navigator to <code>/serverless-workers/cloud-run.md</code>. It matched two words but chose the wrong runtime. A local direct link brought the index to 3/6.</p></section>
+<section><h2>02 &nbsp; Verify the workflow</h2>
+<p>On a real local server, the approval signal was recorded while the Worker was offline. All three controlled runs remained open until a replacement Worker started.</p>
+<pre>Paused     RUNNING    RUNNING    RUNNING
+Resumed    17.7 ms    16.9 ms    20.7 ms
+Result     APPROVED   APPROVED   APPROVED</pre>
+<small>Local timings include replacement Worker startup and result retrieval.</small></section>
+<section><h2>03 &nbsp; Replay a synthetic signup</h2>
+<p>Local simulation only. No account, external requests or saved data.</p>
+<select id="source" aria-label="Referral"><option>ChatGPT</option><option>Perplexity</option><option>Direct</option></select>
+<button id="next">Visit docs</button><button id="reset">Reset</button>
+<pre id="log" aria-live="polite">No events</pre></section>
+<script>
+const steps=['Visit docs','Open quickstart','Show signup intent','Create mock account','Activate mock workflow']
+const events=['visit','evaluate','intent','complete','activate']
+let state=[]
+const get=id=>document.getElementById(id)
+get('next').onclick=()=>{
+ if(state.length===steps.length)return
+ get('source').disabled=true
+ state.push(events[state.length])
+ get('log').textContent=get('source').value+' / synthetic\n'+state.join('\n')+
+ '\nAI-attributed completions: '+Number(state.includes('complete')&&get('source').value!=='Direct')
+ get('next').textContent=steps[state.length]||'Done'
+ get('next').disabled=state.length===steps.length
+}
+get('reset').onclick=()=>{
+ state=[];get('source').disabled=false;get('next').disabled=false
+ get('next').textContent=steps[0];get('log').textContent='No events'
+}
+</script></html>

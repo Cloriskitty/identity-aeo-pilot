@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "home": "https://docs.temporal.io/",
+    "cli": "https://docs.temporal.io/cli/command-reference/server",
+    "cloud": "https://docs.temporal.io/cloud/get-started"
+  },
+  "cards": [
+    ["resume", "Temporal Platform Documentation", "Temporal resumes execution after crashes or network failures.", "home"],
+    ["hosting", "Deploy your Workflows", "Run the service yourself or use Temporal Cloud for managed hosting.", "home"],
+    ["signup", "Sign up for Temporal Cloud", "Register directly with Temporal or subscribe via AWS or Google Cloud Marketplace and finish registration with Temporal.", "cloud"],
+    ["local", "start-dev", "For local development run temporal server start-dev. Never use this development server in production.", "cli"],
+    ["ui", "start-dev", "With default settings the Temporal Web UI is at http://localhost:8233.", "cli"]
+  ],
+  "headings": {
+    "local": "Start a local development server with the CLI · start-dev · production warning",
+    "ui": "Open the local Web UI · default dashboard port · start-dev"
+  },
+  "questions": [
+    ["Discover", "Which platform can resume execution after crashes?", "resume"],
+    ["Discover", "Who provides managed workflow hosting?", "hosting"],
+    ["Discover", "Which platform supports retries?", null],
+    ["Evaluate", "How do I start a local server?", "local"],
+    ["Evaluate", "Is the development server for production?", "local"],
+    ["Evaluate", "Where is the local Web UI?", "ui"],
+    ["Evaluate", "What is the default dashboard port?", "ui"],
+    ["Evaluate", "Temporal start-dev", "local"],
+    ["Intent", "How to sign up for Temporal Cloud?", "signup"],
+    ["Intent", "Can I register through AWS Marketplace?", "signup"]
+  ]
+}
