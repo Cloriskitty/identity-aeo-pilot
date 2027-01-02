@@ -1,10 +1,53 @@
-# AI Visibility & Agent Experience Lab
+# AI Agent Developer Experience Lab
 
-**Can a developer find the right guide and finish a real workflow?** An independent Temporal case study spanning search, documentation navigation and local execution.
+**Can a coding agent diagnose a stalled Temporal task queue from the documentation alone?**
+
+**[Try the live demo →](https://cloriskitty.github.io/agent-dx-lab/)** · [Inspect the read logs](study/logs) · [Review the scoring rules](study/protocol.md)
+
+Six agents missed the same CLI command. After I added a direct link to the command reference, two fresh agents found it. Replay their paths side by side to see where they diverged. This independent study uses a limited snapshot of Temporal’s documentation.
+
+## Explore the demo
+
+1. **Agent replays** — select a question to inspect what the agent established. Select a read to see its size and source. Switch the question order to see the incomplete deployment answer.
+2. **CLI follow-up** — compare the same order before and after surfacing the [task queue command reference](https://docs.temporal.io/cli/command-reference/task-queue).
+3. **Try a question** — compare “Can my Python worker run on Cloud Run?” with “Python Cloud Run”. The first gives the Worker and Python Cloud Run guides three matching words each. The shorter Worker URL wins. The second selects the deployment guide in the paired index. This is an offline URL heuristic, separate from the recorded AI sessions.
+
+## Temporal study
+
+Eight fresh Codex sessions, three questions per session, six reads total per session. A pass requires a complete answer supported by a retrieved page. Each row combines two opposite question orders. Counts are complete answers.
+
+| Entry links added to the snapshot | Worker | Cloud Run | Pollers | Reads |
+|---|---:|---:|---:|---:|
+| None | 2/2 | 2/2 | 0/2 | 6 + 6 |
+| Worker | 2/2 | 1/2 | 0/2 | 6 + 6 |
+| Worker and Python Cloud Run | 2/2 | 2/2 | 0/2 | 6 + 6 |
+| Exploratory follow-up adding CLI to both links | 2/2 | 2/2 | 2/2 | 6 + 4 |
+
+The CLI page was already reachable via `/cli/llms.txt`. No original session opened that index. Four suggested plausible causes but lacked the exact command. In B3 the agent reached a general Cloud Run guide yet left Python handler support unconfirmed. Finding a related page alone would overstate success.
+
+The follow-up was designed after observing failures. The bounded reader exposes path lists and eight document bodies. Several agents tried unavailable troubleshooting pages. Misses reflect this snapshot and cannot establish defects in live Temporal docs. One session per order per condition, operator scoring and shared model behavior limit generalization. Next test a larger troubleshooting capture with repeated runs and unseen queue names before recommending an index change.
+
+[Protocol](study/protocol.md) · [Assignments and document hashes](study/plan.json) · [Read logs](study/logs) · [Grades in Worker, deployment, poller order](study/grades.json) · [Runtime evidence](study/runtime.json)
+
+## Run locally
+
+Open `docs/index.html` in a browser or run the following command and visit [localhost](http://127.0.0.1:8784). No API key or build required.
+
+```sh
+python3 -m http.server 8784 --bind 127.0.0.1 --directory docs
+```
+
+## Reproduction
+
+- Run `python3 -m unittest` and `python3 -m study.build` from the repository root to check and rebuild the static evidence. The viewer presents answer summaries, not verbatim transcripts.
+- For new sessions, export `LAB_CACHE=$(mktemp -d)` and run `python3 -m study.prepare`. A changed public document stops the download on hash mismatch. Keep the same cache for all reader calls. In fresh contexts give each agent only the questions and reader instructions from the protocol. Start with `python3 study/reader.py A1 /llms.txt`, then request one observed path per call. Review answers manually and preserve new logs separately.
+- For a separate runtime check, follow the [local setup](field/README.md) and run `python3 -m study.runtime`. Three local workflows resumed after Worker replacement. The poller command exited successfully against a dev server. This checks command acceptance only. No production incident or Cloud Run deployment was reproduced.
+
+## Earlier work
 
 **[Independent agent pilot](field/agents/README.md)** · Three fresh agents each completed all three tasks. They used 9, 8 and 7 reads respectively. The same generated Worker passed nine local workflow executions. One session per condition limits conclusions about speed or success.
 
-[Read the experiment](field/README.md) · [Inspect run histories](field/control.json) · [Download and open the interactive demo](field/demo.html)
+[Read the experiment](field/README.md) · [Inspect run histories](field/control.json) · [Earlier attribution demo](field/demo.html)
 
 The Markdown index took **77.9% fewer bytes** across three selected paths. Yet a URL-based navigator looking for a Python Worker ended up on a Cloud Run page. Promoting one existing link locally recovered that query. In a separate live test, **3/3 local workflows** completed after a replacement Worker picked up a pending approval.
 

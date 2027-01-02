@@ -1,0 +1,21 @@
+{
+  "budget": 6,
+  "sessions": {
+    "A1": "base",
+    "A2": "paired",
+    "A3": "shortcut",
+    "B1": "base",
+    "B2": "paired",
+    "B3": "shortcut", "C1": "repair", "C2": "repair"
+  },
+  "hashes": {
+    "/develop/python/workers/run-worker-process.md": "5192daf1388a3b493c62ae83e5e6ddba2426f34cece8bdc3c2e9452c1d3e3245",
+    "/develop/python/workers/serverless-workers/cloud-run.md": "863c92d9392b30b199135335bd8154d724b713b20d59901d570303b0b13bd777",
+    "/cli/command-reference/task-queue.md": "a3d7c9de2f9e4f76c1d3d4d2ec0138b0b3ff603ca487af3f96c2f2f55e19bb4f",
+    "/serverless-workers/cloud-run.md": "25a4d806825a77379a8d4d7d1fa14a5766fc7cd0880cb84e433624cfb7c66801",
+    "/task-queue.md": "db613362af270665b57f3660eaaacf0b3e76d8104194575a33b55e07c1537ab7",
+    "/cli/setup-cli.md": "947d242fee71e4c5b8ba45fad9c678ccb0513f6320ac41d35c38bc1c9a88b609",
+    "/develop/python/workers.md": "41b356ff2ac205c7b71ef6b3713542bb709de84cc9e1431eaed64ea0f1535a05",
+    "/develop/python/workers/serverless-workers.md": "fbbb0d2cbbb627b0545e7c4ab818eaa3a5e401c9dd6eb1847d19369a44fb5c7e"
+  }
+}
